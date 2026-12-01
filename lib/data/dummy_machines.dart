@@ -1,0 +1,72 @@
+// Author: Dinie (2312409)
+// 7 sample IIUM mahallah machines (4 free, 3 busy) for Milestone 1.
+
+import '../models/laundry_machine.dart';
+
+final List<LaundryMachine> dummyMachines = [
+  LaundryMachine(
+    id: '1',
+    name: 'Washer A1',
+    mahallah: 'Mahallah Ali - Block B',
+    type: 'Washer',
+    isFree: true,
+    minutesLeft: 0,
+    price: 3.00,
+    isFavourite: true,
+  ),
+  LaundryMachine(
+    id: '2',
+    name: 'Dryer B2',
+    mahallah: 'Mahallah Ali - Block B',
+    type: 'Dryer',
+    isFree: false,
+    minutesLeft: 25,
+    price: 4.00,
+  ),
+  LaundryMachine(
+    id: '3',
+    name: 'Washer A2',
+    mahallah: 'Mahallah Ali - Block A',
+    type: 'Washer',
+    isFree: true,
+    minutesLeft: 0,
+    price: 3.00,
+  ),
+  LaundryMachine(
+    id: '4',
+    name: 'Washer C1',
+    mahallah: 'Mahallah Faruq - Block C',
+    type: 'Washer',
+    isFree: false,
+    minutesLeft: 40,
+    price: 3.50,
+    isFavourite: true,
+  ),
+  LaundryMachine(
+    id: '5',
+    name: 'Dryer C2',
+    mahallah: 'Mahallah Faruq - Block C',
+    type: 'Dryer',
+    isFree: true,
+    minutesLeft: 0,
+    price: 4.00,
+  ),
+  LaundryMachine(
+    id: '6',
+    name: 'Washer D1',
+    mahallah: 'Mahallah Siddiq - Block D',
+    type: 'Washer',
+    isFree: false,
+    minutesLeft: 15,
+    price: 3.00,
+  ),
+  LaundryMachine(
+    id: '7',
+    name: 'Dryer D2',
+    mahallah: 'Mahallah Siddiq - Block D',
+    type: 'Dryer',
+    isFree: true,
+    minutesLeft: 0,
+    price: 4.50,
+  ),
+];
